@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/zhangyixuan1122/zhangyixuan1122/main/assets/zyx-lab-banner.svg" alt="ZYX Lab — Zhang Yixuan, student innovator in AI education and science" width="100%" />
+  <img src="https://raw.githubusercontent.com/zhangyixuan1122/zhangyixuan1122/main/assets/zyx-lab-banner.png" alt="ZYX Lab — Zhang Yixuan, student innovator in AI education and science" width="100%" />
 </p>
 
 <h1 align="center">张译轩 · Zhang Yixuan</h1>
@@ -26,8 +26,8 @@ I build student-led AI and science projects, with an emphasis on evidence, repro
 ## 02 · Featured projects / 代表项目
 
 <p align="center">
-  <a href="https://github.com/zhangyixuan1122/ThinkBridge"><img src="https://raw.githubusercontent.com/zhangyixuan1122/zhangyixuan1122/main/assets/thinkbridge-card.svg" alt="ThinkBridge — AI education and independent learning" width="48%" /></a>
-  <a href="https://github.com/zhangyixuan1122/AI-Materials-Education"><img src="https://raw.githubusercontent.com/zhangyixuan1122/zhangyixuan1122/main/assets/materials-card.svg" alt="AI Materials Education — 智材学伴科学探究项目" width="48%" /></a>
+  <a href="https://github.com/zhangyixuan1122/ThinkBridge"><img src="https://raw.githubusercontent.com/zhangyixuan1122/zhangyixuan1122/main/assets/thinkbridge-card.png" alt="ThinkBridge — AI education and independent learning" width="48%" /></a>
+  <a href="https://github.com/zhangyixuan1122/AI-Materials-Education"><img src="https://raw.githubusercontent.com/zhangyixuan1122/zhangyixuan1122/main/assets/materials-card.png" alt="AI Materials Education — 智材学伴科学探究项目" width="48%" /></a>
 </p>
 
 | Project | Focus & evidence |
