@@ -1,37 +1,68 @@
-# 你好，我是张译轩 · Zhang Yixuan
+<p align="center">
+  <img src="assets/zyx-lab-banner.svg" alt="ZYX Lab — Zhang Yixuan, student innovator in AI education and science" width="100%" />
+</p>
 
-**ZYX Lab | 学生科技创新实践者 · AI × 教育 × 科学创新**
+<h1 align="center">张译轩 · Zhang Yixuan</h1>
+<p align="center"><strong>ZYX Lab · AI 教育与科学创新实践者</strong></p>
+<p align="center">
+  <a href="https://zhangyixuan.xyz"><strong>个人官网 · Website</strong></a>　/　
+  <a href="https://github.com/zhangyixuan1122/innovation-portfolio"><strong>成果档案 · Portfolio</strong></a>　/　
+  <a href="https://www.zhihu.com/people/nemuk"><strong>知乎 · Writing</strong></a>　/　
+  <a href="https://gitee.com/zhangyixuan1122"><strong>Gitee</strong></a>
+</p>
 
-我关注如何把人工智能转化为真正有用的学习与科学探索工具。从一个具体问题出发，通过原型、实验、复盘和公开证据持续迭代。
+---
 
-I build and document student-led projects at the intersection of AI, education and science. My focus is turning ideas into testable prototypes and learning from evidence.
+## 01 · About me / 关于我
 
-[个人官网 / Website](https://zhangyixuan.xyz) · [项目档案 / Projects](https://zhangyixuan.xyz/projects/) · [成果与报道 / Evidence](https://github.com/zhangyixuan1122/innovation-portfolio)
+我是张译轩，一名高中生科技创新实践者。我关注 **AI 教育、科学探究与产品研发**，希望把真实问题转化为可以验证的原型，再通过测试和反馈不断改进。
 
-## 精选项目 · Featured Projects
+I build student-led AI and science projects, with an emphasis on evidence, reproducible learning, clear communication and responsible disclosure.
 
-| 项目 / Project | 方向 | 当前状态 |
-| --- | --- | --- |
-| [ThinkBridge](https://github.com/zhangyixuan1122/ThinkBridge) | AI 私人导师；共同推理、独立迁移检测 | 本地原型，Hackbridge × neXus 参赛中 |
-| [AI Resource Manager](https://github.com/zhangyixuan1122/ai-resource-manager) | 月球/火星基地民用资源管理研究 | 2026 全国青少年航天创新大赛总决赛一等奖（团队） |
-| [智材学伴 / AI Materials Education](https://github.com/zhangyixuan1122/AI-Materials-Education) | AI 与材料科学探究式学习 | 全球 AI+材料创新应用大赛决赛、获赛事认可 |
-| [ZYX Lab](https://github.com/zhangyixuan1122/zyxlab) | 研发笔记、公开项目记录 | 技术档案与文章 |
-| [个人官网](https://github.com/zhangyixuan1122/zhangyixuan.xyz) | 科技作品展示与个人品牌 | 静态网站源码 |
+- **Build** — 从问题到原型 / From idea to prototype
+- **Validate** — 测试、证据与复盘 / Test, measure, reflect
+- **Share** — 公开设计和可核验记录 / Document and share verified work
 
-## 代表经历 · Highlights
+## 02 · Featured projects / 代表项目
 
-- **2026 全国青少年航天创新大赛**：京津冀赛区一等奖、全国总决赛一等奖（同一团队项目）。
-- **2026 全球 AI+材料创新应用大赛**：参与决赛现场展示与答辩；完成科创训练营并取得结业证书。
-- **校园科创实践**：科技队队长、学生会宣传部部长，参与科技创新与校园活动组织。
+<p align="center">
+  <a href="https://github.com/zhangyixuan1122/ThinkBridge"><img src="assets/thinkbridge-card.svg" alt="ThinkBridge — AI education and independent learning" width="48%" /></a>
+  <a href="https://github.com/zhangyixuan1122/AI-Materials-Education"><img src="assets/materials-card.svg" alt="AI Materials Education — 智材学伴科学探究项目" width="48%" /></a>
+</p>
 
-完整公开记录与来源请见 [Innovation Portfolio](https://github.com/zhangyixuan1122/innovation-portfolio)。
+| Project | Focus & evidence |
+| :--- | :--- |
+| **[ThinkBridge](https://github.com/zhangyixuan1122/ThinkBridge)** | AI 私人导师，探索共同推理协议（CRP）、分级提示与独立检测。现为原型；[公开设计](https://github.com/zhangyixuan1122/ThinkBridge/blob/main/docs/CRP_DESIGN.md) · [59 秒演示](https://github.com/zhangyixuan1122/ThinkBridge/releases/tag/cp2-functional-demo-2026-12-24) |
+| **[智材学伴 · AI Materials Education](https://github.com/zhangyixuan1122/AI-Materials-Education)** | AI 辅助材料科学探究式学习；全球 AI+材料创新应用大赛决赛作品，[公开报道](https://www.sohu.com/a/1084548048_121117468)。 |
+| **[AI Resource Manager](https://github.com/zhangyixuan1122/ai-resource-manager)** | 月球/火星基地民用资源管理研究公开档案；2026 全国青少年航天创新大赛总决赛一等奖（团队项目）。 |
+| **[Innovation Portfolio](https://github.com/zhangyixuan1122/innovation-portfolio)** | 科创项目、竞赛荣誉、可核验公开来源。 |
+| **[ZYX Lab](https://github.com/zhangyixuan1122/zyxlab)** | 公开实践笔记与项目记录。 |
+| **[Personal Website](https://github.com/zhangyixuan1122/zhangyixuan.xyz)** | 个人科技作品集与文章档案网站源码。 |
 
-## 持续探索 · Focus
+## 03 · Milestones / 代表经历
 
-- AI 教育产品：把学习过程变成可以观察、验证、迭代的体验。
-- 科学计算与系统思维：关注非军事科研场景、数据分析和可解释决策。
-- 产品设计与实践：TypeScript、Next.js、原型测试、实验验证与项目表达。
+| Year | Achievement | Evidence |
+| :---: | :--- | :--- |
+| 2026 | **全国青少年航天创新大赛 · 总决赛一等奖**（团队） | [总决赛报道](https://www.sohu.com/a/1065453462_121117468) |
+| 2026 | **全国青少年航天创新大赛 · 京津冀赛区一等奖**（同一团队项目） | [赛区报道](https://www.sohu.com/a/1049352006_121117468) |
+| 2026 | **全球 AI+材料创新应用大赛 · 优秀奖**（团队作品，证书所载）；现场决赛答辩及科创训练营结业 | [决赛及训练营报道](https://www.sohu.com/a/1084548048_121117468) |
+| 2026 | **第40届保定市青少年科技创新大赛 · 三等奖**（集体项目） | [公开获奖名单](https://www.bdkxw.org.cn/Public/Admin/2026/03/26/93070735.pdf) |
 
-**Build deliberately. Learn honestly. Share responsibly.**
+校园实践：科技队队长、学生会宣传部部长。更多可核验经历与来源见 [个人成果档案](https://github.com/zhangyixuan1122/innovation-portfolio)。
 
-本主页包含公开项目档案与实际研发记录；未公开成果、商业计划、个人信息及团队私有材料不在此发布。
+## 04 · Research & writing / 研究与写作
+
+- **AI education** · 智能学习、分级启发与自主解题评估。
+- **Product development** · TypeScript、Next.js、原型实现、功能测试与设计迭代。
+- **Scientific inquiry** · 通过公开资料、可验证问题与证据支持科学探究。
+
+### 精选文章 / Selected writing
+
+- [AI家教为什么不能只给答案？ThinkBridge 的共同推理协议（CRP）实践](https://zhuanlan.zhihu.com/p/2120136584913741078)
+- [智材学伴 · AI 与材料科学教育项目档案](https://github.com/zhangyixuan1122/AI-Materials-Education)
+- [张译轩：我的AI与航空航天科技创新实践](https://zhuanlan.zhihu.com/p/2082050582265833211)
+
+---
+
+<p align="center"><strong>Build deliberately. Learn honestly. Share responsibly.</strong></p>
+<p align="center"><sub>公开档案仅呈现真实、可核验信息；团队成果注明协作属性，待验证的结果不作既成事实表述。</sub></p>
