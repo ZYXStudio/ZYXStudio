@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">张译轩 · Zhang Yixuan</h1>
-<p align="center"><strong>ZYX Lab · AI 教育与科学创新实践者</strong></p>
+<p align="center"><strong>ZYXStudio · AI 教育与科学创新实践者</strong></p>
 <p align="center">
   <a href="https://zhangyixuan.xyz"><strong>个人官网 · Website</strong></a>　/　
   <a href="https://github.com/ZYXStudio/innovation-portfolio"><strong>成果档案 · Portfolio</strong></a>　/　
@@ -32,7 +32,7 @@ I build student-led AI and science projects, with an emphasis on evidence, repro
 
 | Project | Focus & evidence |
 | :--- | :--- |
-| **[ThinkBridge](https://github.com/ZYXStudio/ThinkBridge)** | AI 私人导师，探索共同推理协议（CRP）、分级提示与独立检测。现为原型；[公开设计](https://github.com/ZYXStudio/ThinkBridge/blob/main/docs/CRP_DESIGN.md) · [59 秒演示](https://github.com/ZYXStudio/ThinkBridge/releases/tag/cp2-functional-demo-2026-12-24) |
+| **[ThinkBridge](https://github.com/ZYXStudio/ThinkBridge)** | AI 私人导师，探索共同推理协议（CRP）、分级提示与独立检测。现为原型；[公开设计](https://github.com/ZYXStudio/ThinkBridge/blob/main/docs/CRP_DESIGN.md) · [59 秒演示](https://github.com/ZYXStudio/ThinkBridge/releases/tag/cp2-functional-demo-2026-12-24) · [公开验证](https://github.com/ZYXStudio/ThinkBridge/blob/main/docs/VALIDATION_GUIDE.md) · [研发日志](https://github.com/ZYXStudio/ThinkBridge/blob/main/CHANGELOG.md) |
 | **[智材学伴 · AI Materials Education](https://github.com/ZYXStudio/AI-Materials-Education)** | AI 辅助材料科学探究式学习；全球 AI+材料创新应用大赛决赛作品，[公开报道](https://www.sohu.com/a/1084548048_121117468)。 |
 | **[AI Resource Manager](https://github.com/ZYXStudio/ai-resource-manager)** | 月球/火星基地民用资源管理研究公开档案；2026 全国青少年航天创新大赛总决赛一等奖（团队项目）。 |
 | **[Innovation Portfolio](https://github.com/ZYXStudio/innovation-portfolio)** | 科创项目、竞赛荣誉、可核验公开来源。 |
