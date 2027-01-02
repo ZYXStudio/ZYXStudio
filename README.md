@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ZYXStudio/ZYXStudio/main/assets/zyx-lab-banner.png" alt="ZYX Lab — Zhang Yixuan, student innovator in AI education and science" width="100%" />
+  <img src="https://raw.githubusercontent.com/ZYXStudio/ZYXStudio/main/assets/zyx-lab-banner.png?v=studio" alt="ZYX Studio — Zhang Yixuan, student innovator in AI education and science" width="100%" />
 </p>
 
 <h1 align="center">张译轩 · Zhang Yixuan</h1>
-<p align="center"><strong>ZYXStudio · AI 教育与科学创新实践者</strong></p>
+<p align="center"><strong>ZYX Studio · AI 教育与科学创新实践者</strong></p>
 <p align="center">
   <a href="https://zhangyixuan.xyz"><strong>个人官网 · Website</strong></a>　/　
   <a href="https://github.com/ZYXStudio/innovation-portfolio"><strong>成果档案 · Portfolio</strong></a>　/　
@@ -36,7 +36,7 @@ I build student-led AI and science projects, with an emphasis on evidence, repro
 | **[智材学伴 · AI Materials Education](https://github.com/ZYXStudio/AI-Materials-Education)** | AI 辅助材料科学探究式学习；全球 AI+材料创新应用大赛决赛作品，[公开报道](https://www.sohu.com/a/1084548048_121117468)。 |
 | **[AI Resource Manager](https://github.com/ZYXStudio/ai-resource-manager)** | 月球/火星基地民用资源管理研究公开档案；2026 全国青少年航天创新大赛总决赛一等奖（团队项目）。 |
 | **[Innovation Portfolio](https://github.com/ZYXStudio/innovation-portfolio)** | 科创项目、竞赛荣誉、可核验公开来源。 |
-| **[ZYX Lab](https://github.com/ZYXStudio/zyxlab)** | 公开实践笔记与项目记录。 |
+| **[ZYX Studio](https://github.com/ZYXStudio/zyxlab)** | 公开实践笔记与项目记录。 |
 | **[Personal Website](https://github.com/ZYXStudio/zhangyixuan.xyz)** | 个人科技作品集与文章档案网站源码。 |
 
 ## 03 · Milestones / 代表经历

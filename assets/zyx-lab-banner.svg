@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="340" viewBox="0 0 1120 340" role="img" aria-labelledby="title desc">
-<title id="title">ZYX Lab — Zhang Yixuan</title><desc id="desc">Personal technology portfolio in ink navy, teal and warm ivory, focused on AI education and evidence-led innovation.</desc>
+<title id="title">ZYX Studio — Zhang Yixuan</title><desc id="desc">Personal technology portfolio in ink navy, teal and warm ivory, focused on AI education and evidence-led innovation.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1729"/><stop offset="1" stop-color="#142C40"/></linearGradient>
   <linearGradient id="accent"><stop stop-color="#77E4CA"/><stop offset="1" stop-color="#6DAAF1"/></linearGradient>
@@ -10,7 +10,7 @@
 <rect x="695" y="0" width="425" height="340" rx="24" fill="url(#grid)"/>
 <path d="M0 300H1120" stroke="#79A1B6" stroke-opacity=".28"/>
 <rect x="48" y="36" width="8" height="26" rx="4" fill="#77E4CA"/>
-<text x="71" y="55" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="4" fill="#A4C9D9">ZYX LAB  /  PERSONAL PORTFOLIO</text>
+<text x="71" y="55" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="4" fill="#A4C9D9">ZYX Studio  /  PERSONAL PORTFOLIO</text>
 <text x="47" y="139" font-family="Arial,Helvetica,sans-serif" font-size="64" font-weight="700" letter-spacing="-2" fill="#F3F6F8">Zhang Yixuan</text>
 <text x="49" y="183" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" fill="#C3DAE4">Student innovator · AI education · Science</text>
 <rect x="48" y="221" width="54" height="4" rx="2" fill="url(#accent)"/>
@@ -23,7 +23,7 @@
   <circle cx="97" cy="-68" r="5" fill="#76E3C8"/>
   <circle cx="-94" cy="69" r="5" fill="#83B8FA"/>
   <path d="M-25 -22H16L-25 23H19M-20 -22H12" stroke="#E9F5F4" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-  <text y="44" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="3" fill="#9DE9DC">ZYX LAB</text>
+  <text y="42" text-anchor="middle" stroke="#12293A" stroke-width="4" paint-order="stroke" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700" letter-spacing="0.8" fill="#9DE9DC">ZYX Studio</text>
 </g>
 <text x="48" y="324" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#88A7BA">IDEA  /  PROTOTYPE  /  VALIDATE  /  SHARE</text>
 <text x="1071" y="324" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="2" fill="#88A7BA">PORTFOLIO  /  2026</text>
