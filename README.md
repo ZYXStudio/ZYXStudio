@@ -1,76 +1,61 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ZYXStudio/ZYXStudio/main/assets/zyx-lab-banner.png?v=studio" alt="ZYX Studio — Zhang Yixuan, student innovator in AI education and science" width="100%" />
-</p>
+<a href="https://zhangyixuan.xyz/"><img src="./assets/zhang-yixuan.svg" width="100%" alt="张译轩 · Zhang Yixuan — ZYX Studio 个人官网"></a>
 
-<h1 align="center">张译轩 · Zhang Yixuan</h1>
-<p align="center"><strong>ZYX Studio · AI 教育与科学创新实践者</strong></p>
-<p align="center">
-  <a href="https://zhangyixuan.xyz"><strong>个人官网 · Website</strong></a>　/　
-  <a href="https://github.com/ZYXStudio/innovation-portfolio"><strong>成果档案 · Portfolio</strong></a>　/　
-  <a href="https://www.zhihu.com/people/nemuk"><strong>知乎 · Writing</strong></a>　/　
-  <a href="https://gitee.com/zhangyixuan1122"><strong>Gitee</strong></a>
-</p>
+# 张译轩 / Zhang Yixuan
 
----
+我是张译轩，**保定三中科技队队长、学生会宣传部部长**，也是一名高中生科技创新实践者。**ZYX Studio** 是我的个人项目档案。
 
-## 01 · About me / 关于我
+我在保定市第三中学读高中，关注 **AI、航空航天与智能系统**。月球基地供电不足，哪些任务可以暂缓？撤掉 AI 的提示，学生还能独立解出下一道题吗？我把这两个问题分别做成了基地仿真系统和物理辅导原型。
 
-我是张译轩，一名高中生科技创新实践者。我关注 **AI 教育、科学探究与产品研发**，希望把真实问题转化为可以验证的原型，再通过测试和反馈不断改进。
+*I’m a high school student in Baoding, China. I lead our school’s science and technology team and build prototypes for space habitat simulations and AI-assisted learning.*
 
-I build student-led AI and science projects, with an emphasis on evidence, reproducible learning, clear communication and responsible disclosure.
+**[个人官网](https://zhangyixuan.xyz/)**　·　[成长时间线](https://zhangyixuan.xyz/timeline/)　·　[项目档案](https://github.com/ZYXStudio/innovation-portfolio)　·　[报道与来源](https://zhangyixuan.xyz/media/)　·　[知乎](https://www.zhihu.com/people/nemuk)　·　[Gitee](https://gitee.com/zhangyixuan1122)
 
-- **Build** — 从问题到原型 / From idea to prototype
-- **Validate** — 测试、证据与复盘 / Test, measure, reflect
-- **Share** — 公开设计和可核验记录 / Document and share verified work
+## 代表项目 · Selected work
 
-## 02 · Featured projects / 代表项目
+### [面向月球/火星基地的 AI 资源管家系统](https://github.com/ZYXStudio/ai-resource-manager)
 
-<p align="center">
-  <a href="https://github.com/ZYXStudio/ThinkBridge"><img src="https://raw.githubusercontent.com/ZYXStudio/ZYXStudio/main/assets/thinkbridge-card.png" alt="ThinkBridge — AI education and independent learning" width="48%" /></a>
-  <a href="https://github.com/ZYXStudio/AI-Materials-Education"><img src="https://raw.githubusercontent.com/ZYXStudio/ZYXStudio/main/assets/materials-card.png" alt="AI Materials Education — 智材学伴科学探究项目" width="48%" /></a>
-</p>
+**主要负责人、第一作者**　/　2026 年全国青少年航天创新大赛团队项目
 
-| Project | Focus & evidence |
-| :--- | :--- |
-| **[ThinkBridge](https://github.com/ZYXStudio/ThinkBridge)** | AI 私人导师，探索共同推理协议（CRP）、分级提示与独立检测。现为原型；[公开设计](https://github.com/ZYXStudio/ThinkBridge/blob/main/docs/CRP_DESIGN.md) · [59 秒演示](https://github.com/ZYXStudio/ThinkBridge/releases/tag/cp2-functional-demo-2026-12-24) · [公开验证](https://github.com/ZYXStudio/ThinkBridge/blob/main/docs/VALIDATION_GUIDE.md) · [研发日志](https://github.com/ZYXStudio/ThinkBridge/blob/main/CHANGELOG.md) |
-| **[智材学伴 · AI Materials Education](https://github.com/ZYXStudio/AI-Materials-Education)** | AI 辅助材料科学探究式学习；全球 AI+材料创新应用大赛决赛作品，[公开报道](https://www.sohu.com/a/1084548048_121117468)。 |
-| **[AI Resource Manager](https://github.com/ZYXStudio/ai-resource-manager)** | 月球/火星基地民用资源管理研究公开档案；2026 全国青少年航天创新大赛总决赛一等奖（团队项目）。 |
-| **智跃星峰 · StarClimb** | 跨年黑客松团队互动叙事实践；[项目复盘](https://zhuanlan.zhihu.com/p/2122457383255527910) · [原创交互验证图与测试方法](https://github.com/ZYXStudio/innovation-portfolio/blob/main/docs/hackathon-playtest-checklist.md)。公开记录非完整游戏源码。 |
-| **[Innovation Portfolio](https://github.com/ZYXStudio/innovation-portfolio)** | 科创项目、竞赛荣誉、可核验公开来源。 |
-| **[ZYX Studio](https://github.com/ZYXStudio/zyxlab)** | 公开实践笔记与项目记录。 |
-| **[Personal Website](https://github.com/ZYXStudio/zhangyixuan.xyz)** | 个人科技作品集与文章档案网站源码。 |
+我在仿真系统里把基地分为五个区域。供电紧张时，生命维持舱需要持续运转，实验舱的部分任务却可以推迟。为此，我把任务的紧迫程度纳入资源调度，负责技术路线、软件开发、AI 模块设计和现场答辩。团队获得京津冀赛区一等奖、全国总决赛高中组一等奖。
 
-### Recent updates / 近期进展
+[系统设计笔记](https://zhangyixuan.xyz/articles/resource-manager-thinking/) · [赛区报道](https://www.sohu.com/a/1049352006_121117468) · [全国赛报道](https://www.sohu.com/a/1065453462_121117468)
 
-- **2027 · 01** — [ThinkBridge 研发日志](https://github.com/ZYXStudio/ThinkBridge/blob/main/CHANGELOG.md)：检查点 2 已通过；最新独立候选版验证包含 137 项单元测试与 71 项模拟服务浏览器测试，正式团队集成和真实教学效果待验证。
-- **2027 · 01** — [智跃星峰交互叙事验证笔记](https://github.com/ZYXStudio/innovation-portfolio/blob/main/docs/hackathon-playtest-checklist.md)：分享双轮单变量验证、匿名记录模板及复测检查表，不对实际玩家测试结果作未证实的声明。
+### [ThinkBridge](https://github.com/ZYXStudio/ThinkBridge) · AI 物理辅导原型
 
-## 03 · Milestones / 代表经历
+**项目开发**　/　TypeScript、Next.js
 
-| Year | Achievement | Evidence |
-| :---: | :--- | :--- |
-| 2026 | **全国青少年航天创新大赛 · 总决赛一等奖**（团队） | [总决赛报道](https://www.sohu.com/a/1065453462_121117468) |
-| 2026 | **全国青少年航天创新大赛 · 京津冀赛区一等奖**（同一团队项目） | [赛区报道](https://www.sohu.com/a/1049352006_121117468) |
-| 2026 | **全球 AI+材料创新应用大赛 · 优秀奖**（团队作品，证书所载）；现场决赛答辩及科创训练营结业 | [决赛及训练营报道](https://www.sohu.com/a/1084548048_121117468) |
-| 2026 | **第40届保定市青少年科技创新大赛 · 三等奖**（集体项目） | [公开获奖名单](https://www.bdkxw.org.cn/Public/Admin/2026/03/26/93070735.pdf) |
+我从高中物理的静电场练习入手。学生先说出自己判断电场方向的依据，遇到困难时再逐步获得提示。换一道新题，系统撤去提示，分开记录独立首答和求助后的作答。项目通过了 Hackbridge × neXus AI Hackathon 2027 第二阶段审核。下方演示展示的是本地原型，教学效果还有待验证。
 
-校园实践：科技队队长、学生会宣传部部长。更多可核验经历与来源见 [个人成果档案](https://github.com/ZYXStudio/innovation-portfolio)。
+[观看 59 秒演示](https://github.com/ZYXStudio/ThinkBridge/releases/tag/cp2-functional-demo-2026-12-24) · [共同推理协议](https://github.com/ZYXStudio/ThinkBridge/blob/main/docs/CRP_DESIGN.md) · [验证指南](https://github.com/ZYXStudio/ThinkBridge/blob/main/docs/VALIDATION_GUIDE.md) · [研发日志](https://github.com/ZYXStudio/ThinkBridge/blob/main/CHANGELOG.md)
 
-## 04 · Research & writing / 研究与写作
+### [智材学伴](https://github.com/ZYXStudio/AI-Materials-Education) · 材料科学探究式学习平台
 
-- **AI education** · 智能学习、分级启发与自主解题评估。
-- **Product development** · TypeScript、Next.js、原型实现、功能测试与设计迭代。
-- **Scientific inquiry** · 通过公开资料、可验证问题与证据支持科学探究。
+**主要负责人、第一作者**　/　2026 年全球 AI+材料创新应用大赛团队优秀奖
 
-### 精选文章 / Selected writing
+材料的结构怎样影响它的性能？我把课程检索、AI 答疑和虚拟实验放进同一段学习流程，让学生带着问题做实验，再解释观察到的现象。在清华大学举行的决赛中，我展示了这套流程，并回答了评委关于技术验证和课堂应用的问题。
 
-- [高中生参加黑客松：怎样让游戏里的选择真正产生后果？](https://zhuanlan.zhihu.com/p/2122457383255527910)
-- [高中生参加科技创新大赛，项目答辩应该如何准备？](https://zhuanlan.zhihu.com/p/2120137481404339535)
-- [AI家教为什么不能只给答案？ThinkBridge 的共同推理协议（CRP）实践](https://zhuanlan.zhihu.com/p/2120136584913741078)
-- [智材学伴 · AI 与材料科学教育项目档案](https://github.com/ZYXStudio/AI-Materials-Education)
-- [张译轩：我的AI与航空航天科技创新实践](https://zhuanlan.zhihu.com/p/2082050582265833211)
+[项目与答辩记录](https://zhangyixuan.xyz/articles/zhicai-xueban/) · [决赛及训练营报道](https://www.sohu.com/a/1084548048_121117468)
+
+## 智跃星峰 · 北京跨年黑客松
+
+<a href="https://zhangyixuan.xyz/awards/#beijing-hackathon-2026"><img src="https://raw.githubusercontent.com/ZYXStudio/zhangyixuan.xyz/main/public/images/beijing-hackathon-small.webp" width="65%" alt="北京 AI 原点社区，跨年黑客松团队二等奖颁奖合影"></a> <a href="https://zhangyixuan.xyz/projects/#zhiyue-xingfeng"><img src="https://raw.githubusercontent.com/ZYXStudio/zhangyixuan.xyz/main/public/images/xingfeng-poster-small.webp" width="30.65%" alt="智跃星峰作品海报，回到过去，还是走向未知？"></a>
+
+**2026.12.30–31　北京 AI 原点社区　/　星巡 4climbing · 团队二等奖**
+
+我带领一名校科技队队员，与两名大学生组队，围绕「未竟之事」共同创作了科幻互动游戏《智跃星峰》。玩家迈步探索星球，用手势指认事物，尝试破译异星语言。走进地下控制室后，摆在玩家面前的是最后一道选择题。城市仅剩的能源，该用来保存过去的记忆，还是留给未来？
+
+[作品与海报](https://zhangyixuan.xyz/projects/#zhiyue-xingfeng) · [我的黑客松复盘](https://zhuanlan.zhihu.com/p/2122457383255527910) · [交互测试清单](https://github.com/ZYXStudio/innovation-portfolio/blob/main/docs/hackathon-playtest-checklist.md)
+
+## 从机器人到航天 · Field notes
+
+在学校科技节和科技市集上，我向同学介绍作品，讲解项目想解决的问题和设计思路。
+
+- **2024**　我参加了[第 16 届河北省青少年机器人竞赛](https://zhangyixuan.xyz/timeline/#robotics-2024)，获得二等奖。
+- **2025**　我带队参加[「亦航杯」全国中小学飞行器数智挑战赛](https://zhangyixuan.xyz/articles/aircraft-digital-challenge/)，团队在协同运用赛道获全国银牌和优胜奖。
+- **2026**　我作为主要负责人参与[广深组合型人工智能交通路网分析系统](https://zhangyixuan.xyz/projects/#traffic-network)，团队获得第 40 届保定市青少年科技创新大赛三等奖。
+
+[我怎样带科技队做项目](https://zhangyixuan.xyz/articles/technology-team-practice/) · [如何准备项目答辩](https://zhuanlan.zhihu.com/p/2120137481404339535) · [AI 家教为什么不能只给答案](https://zhuanlan.zhihu.com/p/2120136584913741078)
 
 ---
 
-<p align="center"><strong>Build deliberately. Learn honestly. Share responsibly.</strong></p>
-<p align="center"><sub>公开档案仅呈现真实、可核验信息；团队成果注明协作属性，待验证的结果不作既成事实表述。</sub></p>
+[zhangyixuan.xyz](https://zhangyixuan.xyz/)　·　[全部文章](https://zhangyixuan.xyz/articles/)　·　[ZYX Studio 笔记](https://github.com/ZYXStudio/zyxlab)　·　[官网源码](https://github.com/ZYXStudio/zhangyixuan.xyz)
